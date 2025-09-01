@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-const APILINK = "http://localhost:3000/api/v1/reviews/";
+const APILINK = "https://movie-review-app-1-y4j6.onrender.com/api/v1/reviews/";
 
 function ReviewList({ reviews, movieId, reloadReviews }) {
   const [editingId, setEditingId] = useState(null);
