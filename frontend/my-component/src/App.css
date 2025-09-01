@@ -1,0 +1,154 @@
+/* ================= Dark & Light Mode Variables ================= */
+:root {
+  --background-color: #f4f4f4;
+  --text-color: #333;
+  --nav-background-color: #333;
+  --nav-text-color: white;
+  --form-background-color: #ddd;
+  --card-background-color: #f9f9f9;
+}
+
+.dark-mode {
+  --background-color: #131720;
+  --text-color: white;
+  --nav-background-color: #131720;
+  --nav-text-color: white;
+  --form-background-color: #151f30;
+  --card-background-color: #151f30;
+}
+
+/* ================= Global Styles ================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+/* ================= Navigation Bar ================= */
+.topnav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--nav-background-color);
+  padding: 10px 16px;
+}
+
+.topnav a {
+  color: var(--nav-text-color);
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.topnav .search-container form {
+  display: flex;
+  background-color: var(--form-background-color);
+  border-radius: 11px;
+  overflow: hidden;
+}
+
+.topnav input[type="text"],
+.topnav input[type="search"] {
+  border: none;
+  padding: 8px 12px;
+  width: 200px;
+  font-size: 14px;
+}
+
+.topnav button {
+  background-color: #007bff;
+  border: none;
+  color: #fff;
+  padding: 0 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.topnav button:hover {
+  background-color: #0056b3;
+}
+
+/* ================= Movie Grid ================= */
+section {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+/* ================= Card Styles ================= */
+.card {
+  background-color: var(--card-background-color);
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.card button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 8px;
+}
+
+.card button:hover {
+  background-color: #0056b3;
+}
+
+/* ================= Inputs in Forms ================= */
+input[type="text"] {
+  width: 100%;
+  padding: 8px 10px;
+  margin: 4px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+}
+
+/* ================= Review Form ================= */
+.review-form {
+  margin-bottom: 16px;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 768px) {
+  section {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+
+  .topnav input[type="search"] {
+    width: 120px;
+  }
+}
