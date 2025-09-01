@@ -8,6 +8,7 @@ import reviews from "./reviews.route.js";
 import connectDB from "./connectdb.js";
 
 const app = express();
+const port = process.env.PORT || 3000
 
 // middleware
 app.use(cors());
