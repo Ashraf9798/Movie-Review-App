@@ -4,7 +4,7 @@ import { useParams, useLocation } from "react-router-dom";
 import ReviewList from "../components/ReviewList";
 import ReviewForm from "../components/ReviewForm";
 
-const APILINK = "http://localhost:3000/api/v1/reviews/";
+const APILINK = "https://movie-review-app-1-y4j6.onrender.com";
 
 function MovieDetails() {
   const { id } = useParams(); // Get movie ID from URL
